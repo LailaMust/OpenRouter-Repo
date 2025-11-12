@@ -1,0 +1,64 @@
+# Environment Variables (SENSITIVE - DO NOT COMMIT)
+.env
+.env.*
+*.env
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Output & Generated Files
+output/
+*.xlsx
+*.csv
+
+# Temporary Files
+temp_uploads/
+tmp/
+cache/
+*.tmp
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+
+demo_simulation.py
+example_evaluation.py
+
+METRIK_EVALUASI.md
+PANDUAN_INSTALASI.md
+QUICK_START.md
+RENCANA_IMPLEMENTASI.md
+
+
+run_streamlit.bat
+run.bat
+setup.bat
